@@ -13,6 +13,13 @@ against the guilty one, and the evaluation reports each for what it is.
 
 Everything runs locally. There is no API key, account, database server or Docker to set up.
 
+## Rewind, branch, compare
+
+![CaseForge demo: rewinding to tick 6, branching the investigation, and comparing the original run with a run where the door log was leaked](docs/assets/caseforge-rewind-branch-compare.gif)
+
+Both runs solve the case. In this seed, leaking the door log adds one tick and one false claim.
+[Reproduce this run](#a-first-investigation) after [installing CaseForge](#installation).
+
 ## What you can do with it
 
 - Watch an investigation tick by tick in a web interface, or run it from the command line.
@@ -115,8 +122,10 @@ Some things to try:
 
 1. Run seed 7 to the end. Find the tick at which the detective drops her first suspect and the record that
    caused it.
-2. Drag the slider to tick 6, open the **Lab** tab, branch, apply *Leak the door log to the press*, and run
-   the branch to the end. Compare it with the original.
+2. To reproduce the demo above in *The Missing Prototype*, finish the original run with seed 7 and the
+   default policies. Drag the slider back to tick 6 and open the **Lab** tab. Select **Branch here**,
+   then **Apply now** under *Leak the door log to the press*. Select **Run to end**. Under **Compare with
+   another run**, choose the original run and select **Compare**.
 3. Start a new run with the detective's policy set to `hasty` and seed 4.
 4. Start a new run with Jonah Reyes, the technician, set to `deceptive` and seed 7. The purple timeline
    entries are his. His **Requests** tab shows what he held back. Compare the finishing tick with the honest
